@@ -1,0 +1,6 @@
+backend
+gpu-service
+graphify-out
+*.pptx
+*.pdf
+create_presentation.py
