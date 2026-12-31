@@ -1,6 +1,7 @@
 import React from 'react';
 import { Activity, Zap, LogOut, User } from 'lucide-react';
 import { useAuth } from '../contexts/AuthContext';
+import { ApiControls } from './ApiControls';
 
 export const Header: React.FC = () => {
   const { user, logout } = useAuth();
@@ -40,6 +41,7 @@ export const Header: React.FC = () => {
         </div>
         
         <div className="flex items-center space-x-3">
+          <ApiControls />
           <div className="hidden md:flex items-center space-x-4">
             <div className="px-3 py-1 rounded-full bg-med-950/50 border border-med-800/50 flex items-center space-x-2">
               <Zap className="w-3 h-3 text-yellow-400" />

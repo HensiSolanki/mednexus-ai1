@@ -7,11 +7,13 @@ import { UsersModule } from './users/users.module';
 import { MetricsModule } from './metrics/metrics.module';
 import { GpuModule } from './gpu/gpu.module';
 import { HealthModule } from './health/health.module';
+import { RedeployModule } from './redeploy/redeploy.module';
 
 @Module({
   imports: [
     ConfigModule.forRoot({ isGlobal: true }),
     HealthModule,
+    RedeployModule,
     GpuModule,
     MetricsModule,
     AuthModule,
